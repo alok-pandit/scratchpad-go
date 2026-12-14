@@ -1,0 +1,6 @@
+tmp/
+.git/
+.github/
+*.exe
+coverage.out
+.env
